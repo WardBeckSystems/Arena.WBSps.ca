@@ -1,4 +1,4 @@
-# Arena.WBSps.ca
+# PLACE.ARENA.WBSps.ca
 
 The **ARENA** of the Ward-Beck XTM (the footer's MIX drop-up): like the STAGE, a place to mix in, here in the round.
 The listener stands on the centre spot facing FRONT; round the floor the rail, round the rail the seats rising.
@@ -13,8 +13,8 @@ modules: the ARENA eight wide (M456), the POSITION picked (M456B: name, source, 
 MASTER (M477: FORMAT 2.0 / 4.0 / 5.1, VU, MASTER LEVEL).
 
 `web/index.ts` is the place: its geometry and how its floor is drawn. The rack, the faces and the hand are the XTM's
-venue kit (`src/modules/venue`), shared with [Stadium](https://github.com/WardBeckSystems/Stadium.WBSps.ca) and
-[Studio](https://github.com/WardBeckSystems/Studio.WBSps.ca). The Audio Tap mixes ([Stage.WBSps.ca](https://github.com/WardBeckSystems/Stage.WBSps.ca) `rust/venues`, `/api/arena`) to
+venue kit (`src/modules/venue`), shared with [Stadium](https://github.com/WardBeckSystems/PLACE.STADIUM.WBSps.ca) and
+[Studio](https://github.com/WardBeckSystems/PLACE.STUDIO.WBSps.ca). The Audio Tap mixes ([PLACE.STAGE.WBSps.ca](https://github.com/WardBeckSystems/PLACE.STAGE.WBSps.ca) `rust/venues`, `/api/arena`) to
 `wbs-arena-mix`, with its own AES67 transmitter.
 
 Copyright (c) 2026 Ward-Beck Systems (Ward-Beck.com - Ward-Beck.ca). All rights reserved.
