@@ -8,7 +8,7 @@
  *                             there: on the centre spot it is in every speaker, at the rail only in its own direction
  *   how tall it stands        how loud (flat = OFF … +10 dB)
  *
- * The TAP mixes (apps/venues, /api/arena) to wbs-arena-mix. The rack, the faces and the hand are the venue kit
+ * The TAP mixes (Stage.WBSps.ca/rust/venues, /api/arena) to wbs-arena-mix. The rack, the faces and the hand are the venue kit
  * (src/modules/venue): this is the place.
  */
 
