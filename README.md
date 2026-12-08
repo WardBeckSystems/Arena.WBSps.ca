@@ -14,7 +14,7 @@ MASTER (M477: FORMAT 2.0 / 4.0 / 5.1, VU, MASTER LEVEL).
 
 `web/index.ts` is the place: its geometry and how its floor is drawn. The rack, the faces and the hand are the XTM's
 venue kit (`src/modules/venue`), shared with [Stadium](https://github.com/WardBeckSystems/Stadium.WBSps.ca) and
-[Studio](https://github.com/WardBeckSystems/Studio.WBSps.ca). The Audio Tap mixes (`apps/venues`, `/api/arena`) to
+[Studio](https://github.com/WardBeckSystems/Studio.WBSps.ca). The Audio Tap mixes ([Stage.WBSps.ca](https://github.com/WardBeckSystems/Stage.WBSps.ca) `rust/venues`, `/api/arena`) to
 `wbs-arena-mix`, with its own AES67 transmitter.
 
 Copyright (c) 2026 Ward-Beck Systems (Ward-Beck.com - Ward-Beck.ca). All rights reserved.
