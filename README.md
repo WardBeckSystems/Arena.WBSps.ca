@@ -17,4 +17,6 @@ venue kit (`src/modules/venue`), shared with [Stadium](https://github.com/WardBe
 [Studio](https://github.com/WardBeckSystems/PLACE.STUDIO.WBSps.ca). The Audio Tap mixes ([PLACE.STAGE.WBSps.ca](https://github.com/WardBeckSystems/PLACE.STAGE.WBSps.ca) `rust/venues`, `/api/arena`) to
 `wbs-arena-mix`, with its own AES67 transmitter.
 
+Test procedure and link check: [TEST.md](TEST.md).
+
 Copyright (c) 2026 Ward-Beck Systems (Ward-Beck.com - Ward-Beck.ca). All rights reserved.
